@@ -1,0 +1,11 @@
+Example slide text. All numbers are examples.
+
+## Slide 2
+Spend by gender, Oct-Feb
+Spend split: men 63% vs women 30%, unknown age 4%.
+ROAS was 2.45 and the ads are profitable.
+
+## Slide 3
+₹85,000 of the ₹2.4 lakh spent in March went to awareness and page-like ads, which made no sales.
+In March about a third of the budget went to ads that were set to get views and page likes. Those ads brought no purchases in the store.
+What we'll do: move the ₹85,000 to the two purchase campaigns from 1 April, and check store sales after 7 days.
