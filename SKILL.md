@@ -13,7 +13,7 @@ A deck the client hears before they read. The person presenting reads each slide
 - A monthly or fortnightly results review.
 - Any findings deck that will be presented live rather than emailed cold.
 
-Pair it with the `plain-english-copy-gate` skill for the line-by-line language check, and with the `meta-ad-round` or `shopify-sales-and-stock` skills for the numbers. For a WhatsApp follow-up after the call, use `client-whatsapp-drafts`.
+Pair it with the [`plain-english-copy-gate`](https://github.com/vishant-art/plain-english-copy-gate) skill for the line-by-line language check, and with the [`meta-ad-round`](https://github.com/vishant-art/meta-ad-round) or [`shopify-sales-and-stock`](https://github.com/vishant-art/shopify-sales-and-stock) skills for the numbers. For a WhatsApp follow-up after the call, use [`client-whatsapp-drafts`](https://github.com/vishant-art/client-whatsapp-drafts).
 
 ## Inputs you need
 
@@ -93,7 +93,7 @@ Put what you could not verify on its own slide or in the appendix. Do not bury i
 
 ### 7. Read it aloud before you send it
 
-Read every slide out loud at call speed. Mark any line where you stumble, run out of breath, or would naturally rephrase. Rewrite those lines the way you said them. Then run `plain-english-copy-gate` on the full text.
+Read every slide out loud at call speed. Mark any line where you stumble, run out of breath, or would naturally rephrase. Rewrite those lines the way you said them. Then run [`plain-english-copy-gate`](https://github.com/vishant-art/plain-english-copy-gate) on the full text.
 
 ### 8. Edits made by others are final
 
